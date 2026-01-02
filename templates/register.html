@@ -1,0 +1,36 @@
+{% extends "layout.html" %}
+{% block title %}
+    <h1 class="title">Register here</h1>
+{% endblock %}
+{% block main %}
+
+
+    <form action="/register" method="post">
+        <input type="text" autofocus name="username" autocomplete="off" placeholder="Username">
+        <div><input type="password" autofocus autocomplete="off" name="password" placeholder="Password"></div>
+        <div><input type="password" autocomplete="off" autofocus name="confirmpassword" placeholder="Confirm Password"></div>
+        <div><button type="submit"> Register</button></div>
+
+
+    </form>
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

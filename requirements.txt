@@ -1,0 +1,5 @@
+Flask
+pandas
+cs50
+Flask-Session
+Werkzeug

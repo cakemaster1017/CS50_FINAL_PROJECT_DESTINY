@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% block title %}
+
+{% endblock %}
+{% block main %}
+    <p> </p>
+
+    <table id="history">
+        <tr>
+            <th> Date </th>
+            <th> Results</th>
+            <th> </th>
+
+        </tr>
+        {% for history in histories%}
+            <tr>
+
+                <td> {{history.time}} </td>
+                <td>{{history.results}} </td>
+            </tr>
+
+        {% endfor %}
+
+
+    </table>
+
+{% endblock %}
+

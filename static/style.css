@@ -1,0 +1,103 @@
+form {
+     text-align: center;
+ }
+ 
+ div {
+     margin: 20px;
+ }
+ 
+ .question {
+     text-align: left;
+ }
+ 
+ .title {
+     text-align: center;
+     border: solid;
+ }
+ 
+ p {
+     margin: 30px;
+ }
+ 
+ #giving_button {
+     text-align: right;
+     color: white;
+ 
+ }
+ 
+ .responsive {
+     width: 90%;
+     height: auto;
+     float: right;
+ }
+ 
+ .nav-link {
+     text-align: right;
+     border: solid;
+ }
+ 
+ .advice {
+     border-style: solid;
+     margin: 30px;
+     padding: 20px;
+ 
+ 
+ }
+ 
+ #history {
+     border-style: solid;
+     border-width: thick;
+     width: 70%;
+     border-collapse: collapse;
+     text-align: center;
+     margin-left: 200px;
+     margin-top: 20px;
+ }
+ 
+ /*  from how to in w3 schools. needed to center picture*/
+ #apology {
+     width: 80%;
+     display: block;
+     margin-left: auto;
+     margin-right: auto;
+ }
+ 
+ #bold {
+     font-size: 50px;
+ }
+ 
+ #bolder {
+     text-align: center;
+ }
+ 
+ .card-body {
+     text-align: center;
+     font-size: 80px;
+ 
+ 
+ }
+ 
+ .card {
+     margin-left: 450px
+ }
+ 
+ /* references ai */
+ @keyframes myanimation {
+     from {
+         text-shadow: 0 0 5px #fff, 0 0 10px #3498db;
+     }
+ 
+     to {
+         text-shadow: 0 0 20px #fff, 0 0 30px #2ecc71;
+     }
+ }
+ 
+ #animation,
+ #bold {
+     text-align: center;
+     font-size: 4rem;
+     /* name | duration | timing | iteration | direction */
+     animation: myanimation 1s ease-in-out infinite alternate;
+     animation-delay: 1s;
+ }
+ 

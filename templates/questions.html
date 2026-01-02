@@ -1,0 +1,127 @@
+{% extends "layout.html" %}
+{% block title %}
+
+{% endblock %}
+{% block main %}
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+
+            {
+
+                document.querySelector("#gender").onclick = function() {
+                    alert("Did you know that studies find mortality and overall death rates are higher in males with lung cancer than in females when screening is not done?")
+                }
+            }
+
+        })
+    </script>
+
+    <div>
+        Please answer these questions as accurately as possible. Also, do not be nervous. As I mentioned previously, this is not a diagnostic tool.
+    </div>
+
+    <form class=" question" method="post">
+        <div>
+            <ol>
+                <div class=" questions">
+                    <li>Question: What is your current age? Input a number</li>
+                    <input name="age" type="number" min="0" required>
+
+
+
+                </div>
+                <div class=" questions" id="gender">
+
+                    <li> Question: What is your gender(biological please)?</li>
+                    <input type="radio" name="gender" id="Male" value="Male" required>
+                    <label for="Male">Male</label>
+                    <input type="radio" name="gender" id="Female" value="Female">
+                    <label for="Female">Female</label>
+
+
+
+
+
+                </div>
+                <div class="questions">
+                    <li>
+                        Question: How many cigarettes do you smoke in a day? (Can input 0 if you do not smoke)
+                        <input type="number" name="cigarette_number" min="0" required>
+
+
+                    </li>
+                </div>
+                <div class="questions">
+                    <li>
+                        Question: How many months have you been smoking? (Can input 0 if you do not smoke)
+                        <input type="number" name="cigarette_months" min="0" required>
+
+
+                    </li>
+                </div>
+
+                <div class="questions">
+                    <li>
+                        Question: How high is your radon exposure. Pick either low, medium or high(If not known, pick unsure)</li>
+                    <input type="radio" name="radon_exposure" id="High" value="High" required>
+                    <label for="High">High</label>
+                    <input type="radio" name="radon_exposure" id="Medium" value="Medium">
+                    <label for="Medium">Medium</label>
+                    <input type="radio" name="radon_exposure" id="Low" value="Low">
+                    <label for="Low">Low</label>
+                    <input type="radio" name="radon_exposure" id="Unsure" value="Unsure">
+                    <label for="Unsure">Unsure</label>
+
+
+
+
+                </div>
+                <div class="questions">
+                    <li>
+                        Question: Have you ever been exposed to asbestos?
+                    </li>
+                    <input type="radio" name="asbestos_exposure" id="Yes_asbestos" value="Yes" required>
+                    <label for="Yes_asbestos">Yes</label>
+                    <input type="radio" name="asbestos_exposure" id="No_asbestos" value="No">
+                    <label for="No_asbestos">No</label>
+
+
+
+
+                </div>
+                <div class="questions">
+                    <li>
+                        Question: Have you ever been exposed to secondhand smoking?
+                    </li>
+                    <input type="radio" name="secondhand_smoking" id="Yes_secondhand" value="Yes" required>
+                    <label for="Yes_secondhand">Yes</label>
+                    <input type="radio" name="secondhand_smoking" id="No_secondhand" value="No">
+                    <label for="No_secondhand">No</label>
+
+
+
+
+                </div>
+                <div class="questions">
+                    <li>
+                        Question: Does your family have a history of lung cancer?
+                    </li>
+                    <input type="radio" name="family_history" id="Yes_family" value="Yes" required>
+                    <label for="Yes_family">Yes</label>
+                    <input type="radio" name="family_history" id="No_family" value="No">
+                    <label for="No_family">No</label>
+
+
+
+
+                </div>
+
+
+            </ol>
+            <input type="submit" name="submit">
+        </form>
+
+    </div>
+    <button><a link href="/"> Click to see your history!</a></button>
+
+{% endblock %}

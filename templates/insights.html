@@ -1,0 +1,48 @@
+{% extends "layout.html" %}
+{% block title %}
+    <h1 class="title">General health advice</h1>
+{% endblock %}
+{% block main %}
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+
+            {
+                document.querySelector("#warning_bingeating").onclick = function() {
+                    alert("Warning: The link clicked takes you to a site about a sensitive topic")
+                }
+            }
+
+        })
+    </script>
+    <p class="advice">
+        Focus on nutrition and maintain a healthy weight.
+        Eating a balanced diet comprising plenty of fruits, vegetables, and whole grains will help in the long run.
+        Limit sugar and processed meats.
+    </p>
+    <p class="advice">
+        Maintaining a healthy weight is also essential. What is important is what you can add to your meals to keep you better satiated and avoid overeating
+        or <a id="warning_bingeating" link href="https://en.wikipedia.org/wiki/Binge_eating">binge eating</a>.
+    </p>
+    <p class="advice">
+        Good sleep is important. The recommended amount of sleep is 7-9 hours. Learn to manage stress as well. It could be using
+        exercise, yoga, meditation or even your favorite hobby.
+    </p>
+
+    <p class="advice">
+        Try to get your home tested for radon exposure.
+
+    </p>
+
+    <p class="advice">
+        Limit alcohol consumption.
+
+    </p>
+
+
+    <p class="advice">
+        Most importantly: Avoid smoking, as it is linked with different types of cancer. Even secondhand smoking may
+        increase the risk of lung cancer.
+    </p>
+
+{% endblock %}

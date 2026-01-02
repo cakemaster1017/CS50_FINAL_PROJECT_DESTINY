@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block title %}
+    <h1 class="title">Login</h1>  
+{% endblock %}
+{% block main %}
+
+<form action= "/login" method = "post">
+     <input type="text" name="username" autofocus placeholder="Username" >
+     <div><input type="password" name = "password" autofocus placeholder="Password"></div>
+     <div><button> Submit</button></div>
+</form>
+
+{% endblock %}

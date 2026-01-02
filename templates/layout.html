@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="initial-scale=1, width=device-width">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <title>Data Project</title>
+    </head>
+
+    <body>
+
+        <h1>{% block title %}{% endblock %}</h1>
+
+
+        {# This is from bootstrap. Inspired by cs50 #}
+        {% if insights_page or result_page or history_page or estimate_page %}
+            <div class="alert alert-danger" role="alert">
+
+                <b>
+                    WARNING: THIS WEBSITE IS NOT A DIAGNOSTIC TOOL IN ANY WAY. IT JUST USES ESTIMATES
+                    AND CORRELATIONS FROM DATA. THIS WEBSITE WAS SIMPLY DESIGNED TO HIGHLIGHT THE DANGERS OF LUNG CANCER.
+
+                </b>
+
+            </div>
+        {% endif %}
+
+        {% if session["user_id"] %}
+            <ul class="nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="/estimate">Questions</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="/insights">General health insights</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/giving">Giving</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/logout"> Logout</a>
+                </li>
+            </ul>
+          
+        {%else%}
+            <ul>
+                <li class="nav-item">
+                    <button> <a class="nav-link" href="/register">Register</a></button>
+                </li>
+                <li class="nav-item">
+                    <button> <a class="nav-link" href="/login">Login</a></button>
+                </li>
+            </ul>
+
+        {% endif %}
+
+
+
+        {% block main %}
+        {% endblock %}
+
+    </body>
+
+</html>
