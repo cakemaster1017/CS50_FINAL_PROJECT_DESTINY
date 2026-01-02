@@ -1,0 +1,19 @@
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite databases (optional, but recommended)
+*.db
+
+# Environment variables
+.env
+
+# macOS junk
+.DS_Store
+
+backupactual.py
+backuplast.py
+backuppandas.py
